@@ -1,3 +1,4 @@
+db01740adf649556c5c7f9091f29555aa0dfdee6924230c2dac213eb1b351f00  BPFaceStudio-v0.2.12.unitypackage
 82e993b023faab4807a8699325f8db56d91ad75a41913512e5a734ad9af0341e  BPFaceStudio-v0.2.10.unitypackage
 29a2bfd22bb37c95c6abf3077c0588f3e31357102ee68739de64e68b03038d0e  BPFaceStudio-v0.2.2-clean.unitypackage
 afadd941f5fd46f8cbfd2accff83953703210641711ab02518bcdc679c36f153  BPFaceStudio-v0.2.3-test.unitypackage
